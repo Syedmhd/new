@@ -8,7 +8,7 @@ Our mission is to make personalized fashion accessible to everyone, regardless o
 
 ## 🌟 Problem Statement
 
-Many people struggle with:
+Many people struggle with :
 - Deciding what to wear every day.
 - Combining existing clothes into stylish outfits.
 - Choosing appropriate outfits for different occasions.
